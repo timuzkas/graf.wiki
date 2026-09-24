@@ -6,4 +6,6 @@
 ***
 
 
-this wiki will help you get familiar with controls and math engine, as well as provide some introduction example.
+this wiki will help you get familiar with controls and math engine, as well as provide some introduction example:
+- [[Otter]] math engine
+- [[Controls]]
